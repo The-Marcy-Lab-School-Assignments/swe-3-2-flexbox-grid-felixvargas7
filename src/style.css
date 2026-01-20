@@ -46,3 +46,50 @@ footer {
 /* ================================ */
 /* Add your CSS below this line */
 /* ================================ */
+
+h1 {
+  margin: 40px 0; 
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+header nav {
+  display: flex;
+  gap: 20px;
+}
+
+section {
+  display: flex;
+  gap: 40px;
+}
+
+aside ul {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  list-style: none;
+  padding: 0;
+}
+
+section > ul {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+@media (min-width: 768px) {
+  section > ul {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 992px) {
+  section > ul {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
